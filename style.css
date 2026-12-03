@@ -1,174 +1,49 @@
 /* =======================================
-                  HOME
+                PORTFOLIO
    ======================================= */
 
-.fundo {
-    width: 100%;
-    min-height: 100vh;
-    padding: 70px 9%;
+.portfolio {
+    margin-bottom: -60px;
 }
 
-.sobre-conteudo {
+.galeria {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 60px;
-    width: 100%;
+    justify-content: center;
+    gap: 90px;
+    flex-wrap: wrap;
+    padding: 80px 20px 60px 20px;
 }
 
-.sobre-textos {
-    flex: 1;
-    max-width: 600px;
-}
-
-.sombra {
-    background-color: #e9a1df;
-    width: fit-content;
-    padding: 10px 16px;
-    border-radius: 12px;
-    margin-bottom: 18px;
-}
-
-.h2 {
+.subtitulo {
     font-family: 'Bodoni Moda', serif;
-    font-size: 32px;
-    font-weight: normal;
-}
-
-.h4 {
-    font-family: 'Bodoni Moda', serif;
-    font-size: 18px;
+    font-size: 25px;
     font-weight: 500;
+    padding: 5px 15px;
+    background-color: #E69DE8;
+    text-align:center;
 }
 
-.texto1,
-.clientes p {
-    font-family: 'Poppins', sans-serif;
-    font-size: 16px;
-    line-height: 1.7;
+.posicionamento {
+    width: 260px;
+    display: flex;
+    flex-direction: column;    
+    align-items: center;       
+    text-align: center;
+    gap: 25px;
 }
 
-.diferenciais,
-.clientes {
-    margin-top: 28px;
-}
-
-.diferenciais h3,
-.clientes h3 {
-    font-family: 'Poppins', sans-serif;
-    font-size: 18px;
-    font-weight: normal;
-    font-style: italic;
-    background-color: #e9a1df;
-    width: fit-content;
-    padding: 8px 16px;
+.foto {
+    width: 240px;
+    height: 420px;
+    object-fit: cover;
     border-radius: 15px;
-    margin-bottom: 14px;
 }
 
-.diferenciais ul {
-    padding-left: 24px;
-    font-family: 'Poppins', sans-serif;
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.9;
-}
-
-.banner {
-    width: 38%;
-    flex-shrink: 0;
-}
-
-.banner img {
-    width: 100%;
-    max-width: 450px;
-    height: auto;
-    display: block;
-    border-radius: 12px;
-}
-
-.line {
-    width: 100%;
-    border: none;
-    border-top: 1.4px solid #000000;
-}
-
-.T2 {
-    font-family: 'Bodoni Moda', serif;
-    font-size: 32px;
-    font-weight: 600;
-}
-
-.diferenca {
-    width: 100%;
-    padding: 50px 9%;
-    background-color: #fff3e6;
-}
-
-.diferenca h2 {
-    font-family: 'Bodoni Moda', serif;
-    font-size: 30px;
-    font-weight: 500;
-    font-style: italic;
-    text-align: center;
-    margin-bottom: 28px;
-}
-
-.cards-diferenca {
-    display: flex;
-    justify-content: space-between;
-    gap: 32px;
-}
-
-.card-diferenca {
-    background-color: #e6a0e8;
-    width: 33.33%;
-    min-height: 180px;
-    padding: 20px;
-    border-radius: 12px;
-    display: flex;
-    flex-direction: column;
-}
-
-.icone {
-    display: flex;
-    align-items: center;
-    margin-bottom: 10px;
-}
-
-.icone svg {
-    display: block;
-    width: 28px;
-    height: 28px;
-    max-width: 100%;
-}
-
-.card-diferenca h3 {
-    font-family: 'Poppins', sans-serif;
-    font-size: 16px;
-    font-weight: 450;
-    font-style: italic;
-    margin-bottom: 8px;
-}
-
-.card-diferenca p {
-    font-family: 'Poppins', sans-serif;
-    font-size: 14px;
-    font-weight: 400;
+.foto-p {
+    font-family: 'Poppins', serif;
+    font-size: 15px;
     line-height: 1.5;
-    margin-bottom: 16px;
-}
-
-.card-diferenca a {
-    display: block;
-    background-color: #984c91;
-    color: #ffffff;
-    font-family: 'Poppins', sans-serif;
-    font-size: 14px;
-    font-weight: 500;
-    text-decoration: none;
     text-align: center;
-    padding: 8px 12px;
-    border-radius: 20px;
-    margin-top: auto;
+    margin: 0;
+    max-width: 500px;
 }
