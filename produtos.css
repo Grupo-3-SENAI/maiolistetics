@@ -1,0 +1,73 @@
+/* =======================================
+                 PRODUTOS
+   ======================================= */
+
+.produtoarea {
+    padding-top: 22px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.produtos {
+    border-radius: 10px;
+    border: 1px solid #E69DE8;
+    width: 175px;
+    margin-left: 25px;
+    height: 100%;
+}
+
+.informacoes {
+    width: 230px;
+    min-height: 250px;
+}
+
+.informacoes p {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+}
+
+.p1 {
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+}
+
+.h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 500;
+    font-size: 18px;
+    width: 200px;
+}
+
+.areaA {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-right: 30px;
+}
+
+.produto-conteudo {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.comprar {
+    width: 400px;
+    height: 35px;
+    background-color: #98488D;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    margin-left: 35px;
+    cursor: pointer;
+}
+
+.informacoes .preco {
+    font-weight: 600;
+}
