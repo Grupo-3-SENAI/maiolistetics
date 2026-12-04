@@ -1,49 +1,152 @@
 /* =======================================
-                PORTFOLIO
+                DESKTOP
    ======================================= */
 
 .portfolio {
-    margin-bottom: -60px;
+    margin-bottom: -3.75rem;
 }
 
 .galeria {
     display: flex;
     justify-content: center;
-    gap: 90px;
+    align-items: center;
+    gap: 5.625rem;
     flex-wrap: wrap;
-    padding: 80px 20px 60px 20px;
+    padding: 5rem 5% 3.75rem;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .subtitulo {
     font-family: 'Bodoni Moda', serif;
-    font-size: 25px;
+    font-size: 1.5625rem;
     font-weight: 500;
-    padding: 5px 15px;
+    padding: 0.3125rem 0.9375rem;
     background-color: #E69DE8;
-    text-align:center;
+    text-align: center;
+    box-sizing: border-box;
+    max-width: 100%;
 }
 
 .posicionamento {
-    width: 260px;
+    width: 100%;
+    max-width: 16.25rem;
+    min-width: 0;
     display: flex;
-    flex-direction: column;    
-    align-items: center;       
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    gap: 25px;
+    gap: 1.5625rem;
+    box-sizing: border-box;
 }
 
 .foto {
-    width: 240px;
-    height: 420px;
+    width: 100%;
+    max-width: 15rem;
+    height: auto;
+    min-height: 0;
+    max-height: 26.25rem;
+    aspect-ratio: 4 / 7;
     object-fit: cover;
-    border-radius: 15px;
+    border-radius: 0.9375rem;
 }
 
 .foto-p {
     font-family: 'Poppins', serif;
-    font-size: 15px;
+    font-size: 0.9375rem;
     line-height: 1.5;
     text-align: center;
     margin: 0;
-    max-width: 500px;
+    width: 100%;
+    max-width: 31.25rem;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
 }
+
+
+/* =======================================
+          TABLETS E CELULARES GRANDES
+              MAX-WIDTH: 768px
+   ======================================= */
+
+@media (max-width: 768px) {
+
+    .portfolio {
+        margin-bottom: -2rem;
+    }
+
+    .galeria {
+        justify-content: center;
+        gap: 2.5rem;
+        padding: 3.75rem 5% 2.5rem;
+    }
+
+    .subtitulo {
+        font-size: 1.375rem;
+        padding: 0.3125rem 0.75rem;
+    }
+
+    .posicionamento {
+        max-width: 45%;
+        gap: 1.25rem;
+    }
+
+    .foto {
+        width: 100%;
+        max-width: 15rem;
+        max-height: 23rem;
+    }
+
+    .foto-p {
+        font-size: 0.875rem;
+        max-width: 100%;
+    }
+}
+
+
+/* =======================================
+             CELULARES PEQUENOS
+              MAX-WIDTH: 480px
+   ======================================= */
+
+@media (max-width: 480px) {
+
+    .portfolio {
+        margin-bottom: -1rem;
+    }
+
+    .galeria {
+        flex-direction: column;
+        justify-content: center;
+        gap: 2rem;
+        padding: 2.5rem 5% 1.875rem;
+    }
+
+    .subtitulo {
+        font-size: 1.25rem;
+        padding: 0.25rem 0.625rem;
+        max-width: 100%;
+    }
+
+    .posicionamento {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 1rem;
+    }
+
+    .foto {
+        width: 100%;
+        max-width: 15rem;
+        max-height: 22rem;
+        aspect-ratio: 4 / 7;
+    }
+
+    .foto-p {
+        width: 100%;
+        max-width: 100%;
+        font-size: 0.8125rem;
+        line-height: 1.5;
+    }
+}
+
