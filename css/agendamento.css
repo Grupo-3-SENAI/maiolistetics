@@ -1,0 +1,187 @@
+/* =======================================
+                DESKTOP
+   ======================================= */
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.titulo-principal {
+    line-height: 1.25;
+    margin-top: 5px;
+}
+
+.formulario {
+    width: 100%;
+    max-width: 680px;
+    background-color: #FFFFFF;
+    border-radius: 26px;
+    padding: 48px 95px 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-family: "Poppins", sans-serif;
+    font-style: italic;
+    box-sizing: border-box;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label,
+.subtitulo {
+    font-size: 1.3rem;
+    color: #111111;
+}
+
+.campo input,
+.campo select {
+    height: 36px;
+    border: none;
+    outline: none;
+    border-radius: 18px;
+    background-color: #EBEBEB;
+    color: #B4B4B4;
+    font-family: 'Poppins';
+    font-style: italic;
+    padding: 0 16px;
+    font-size: 1.1rem;
+    color: #555555;
+    box-sizing: border-box;
+}
+
+.campo input::placeholder {
+    color: #AAAAAA;
+}
+
+.campo select {
+    cursor: pointer;
+}
+
+.disponibilidade {
+    display: flex;
+    align-items: flex-end;
+    gap: 36px;
+    flex-wrap: wrap;
+}
+
+.campo-dia select {
+    width: 85px;
+}
+
+.campo-horario {
+    align-self: flex-start;
+}
+
+.campo-horario select {
+    width: 115px;
+}
+
+.campo-mes {
+    width: 250px;
+}
+
+.formulario button {
+    width: 100%;
+    max-width: 520px;
+    height: 68px;
+    align-self: center;
+    margin-top: 12px;
+    border: none;
+    border-radius: 22px;
+    background-color: #E394E5;
+    color: #FFFFFF;
+    font-family: 'Poppins';
+    font-style: italic;
+    font-size: 1.75rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: #D87BDD;
+}
+
+
+/* =======================================
+          TABLETS E CELULARES GRANDES
+              MAX-WIDTH: 768px
+   ======================================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 40px 20px 60px;
+        gap: 28px;
+    }
+
+    .titulo-principal {
+        font-size: 1.65rem;
+    }
+
+    .formulario {
+        max-width: 540px;
+        padding: 36px 48px;
+    }
+
+    .disponibilidade {
+        gap: 24px;
+    }
+
+    .formulario button {
+        height: 58px;
+        font-size: 1.2rem;
+    }
+}
+
+
+/* =======================================
+             CELULARES PEQUENOS
+              MAX-WIDTH: 480px
+   ======================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 28px 16px 40px;
+        gap: 20px;
+    }
+
+    .titulo-principal {
+        font-size: 1.3rem;
+    }
+
+    .formulario {
+        padding: 28px 22px;
+        border-radius: 20px;
+        gap: 16px;
+    }
+
+    .campo label,
+    .subtitulo {
+        font-size: 0.9rem;
+    }
+
+    .disponibilidade {
+        gap: 12px;
+    }
+
+    .campo-dia select {
+        width: 80px;
+    }
+
+    .formulario button {
+        height: 52px;
+        font-size: 1rem;
+        border-radius: 18px;
+    }
+}
