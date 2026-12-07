@@ -194,21 +194,19 @@
               ATÉ 480px
    ======================================= */
 
+
 @media (max-width: 480px) {
 
     .produtoarea {
-        padding: 1rem 3%;
+        padding: 1rem 1.5rem;
         width: 100%;
+        box-sizing: border-box;
     }
 
     .produtos {
         width: 100%;
         max-width: 100%;
         margin-left: 0;
-    }
-
-    .produtos img {
-        margin-bottom: 1rem;
     }
 
     .informacoes {
@@ -232,6 +230,7 @@
 
     .areaA {
         width: 100%;
+        max-width: 24rem;
         margin-right: 0;
         margin-bottom: 1.25rem;
         gap: 0.875rem;
@@ -242,7 +241,6 @@
         align-items: center;
         justify-content: center;
         gap: 1.5rem;
-        row-gap: 1.5rem;
         width: 100%;
     }
 
